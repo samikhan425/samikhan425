@@ -18,6 +18,9 @@ Main no-code/low-code tools, HTML5 games, aur practical AI automations banata ho
   Exploring Godot 4 and browser-based 3D touch-drag batting mechanics.
 
 ---
+- 💰 **Monthly Budget & Expense Tracker** – Mobile-friendly offline expense tracker with salary/budget limits, SVG donut chart, and CSV/JSON backup.  
+  🔗 [Live App](https://samikhan425.github.io/daily-expense-tracker/) | 💻 [Source Code](https://github.com/samikhan425/daily-expense-tracker)
+
 
 ### 🛠️ Tools & Technologies I Use
 
@@ -31,5 +34,3 @@ Main no-code/low-code tools, HTML5 games, aur practical AI automations banata ho
 
 * GitHub: [@samikhan425](https://github.com/samikhan425)
 * Open to collaborating on local business automations, simple web tools, and AI workflows!
-- 💰 **Monthly Budget & Expense Tracker** – Mobile-friendly offline expense tracker with salary/budget limits, SVG donut chart, and CSV/JSON backup.  
-  🔗 [Live App](https://samikhan425.github.io/daily-expense-tracker/) | 💻 [Source Code](https://github.com/samikhan425/daily-expense-tracker)
